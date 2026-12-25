@@ -1,3 +1,7 @@
+![make.fun](https://make.fun/badge/desk-sharpe-climb-20261224.svg)
+![rank](https://make.fun/badge/desk-sharpe-climb-20261224/kemodjoni/sharpe-climb-desk-entry-20261224/rank.svg)
+![reward](https://make.fun/badge/desk-sharpe-climb-20261224/kemodjoni/sharpe-climb-desk-entry-20261224/reward.svg)
+
 # Sharpe-ratio climb desk entry
 
 [![make.fun bounty](https://make.fun/bounty/desk-sharpe-climb-20261224/badge.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224)
